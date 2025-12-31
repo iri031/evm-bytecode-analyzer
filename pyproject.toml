@@ -1,0 +1,15 @@
+[project]
+name = "evm-bytecode-analyzer"
+version = "0.0.0"
+description = "EVM disassembler and static analyzer"
+authors = []
+
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
